@@ -1,0 +1,31 @@
+2025-09-13 22:37:07,015 - __main__ - INFO - 🚀 Bot started. Commands: .vmm, .mm, .pay, .chk, .qr, .close, .block, .clear, .bin, .upi, .bep, .ltc, .btc, .erc, .trc, .sol, .rcv, .help
+2025-09-13 22:37:07,330 - pyrogram.session.auth - INFO - Start creating a new auth key on DC2
+2025-09-13 22:37:07,330 - pyrogram.connection.connection - INFO - Connecting...
+2025-09-13 22:37:08,570 - pyrogram.connection.connection - INFO - Connected! Production DC2 - IPv4
+2025-09-13 22:37:10,622 - pyrogram.session.auth - INFO - Done auth key exchange: DhGenOk
+2025-09-13 22:37:10,623 - pyrogram.connection.connection - INFO - Disconnected
+2025-09-13 22:37:10,654 - pyrogram.connection.connection - INFO - Connecting...
+2025-09-13 22:37:10,830 - pyrogram.connection.connection - INFO - Connected! Production DC2 - IPv4
+2025-09-13 22:37:10,832 - pyrogram.session.session - INFO - NetworkTask started
+2025-09-13 22:37:12,383 - pyrogram.session.session - INFO - Session initialized: Layer 158
+2025-09-13 22:37:12,384 - pyrogram.session.session - INFO - Device: CPython 3.12.6 - Pyrogram 2.0.106
+2025-09-13 22:37:12,384 - pyrogram.session.session - INFO - System: Windows 11 (en)
+2025-09-13 22:37:12,385 - pyrogram.session.session - INFO - Session started
+2025-09-13 22:37:12,388 - pyrogram.session.session - INFO - PingTask started
+2025-09-13 22:37:21,566 - pyrogram.session.session - INFO - PingTask stopped
+2025-09-13 22:37:21,567 - pyrogram.session.session - INFO - NetworkTask stopped
+2025-09-13 22:37:21,567 - pyrogram.connection.connection - INFO - Disconnected
+2025-09-13 22:37:21,567 - pyrogram.session.session - INFO - Session stopped
+2025-09-13 22:37:21,604 - pyrogram.session.auth - INFO - Start creating a new auth key on DC5
+2025-09-13 22:37:21,605 - pyrogram.connection.connection - INFO - Connecting...
+2025-09-13 22:37:21,727 - pyrogram.connection.connection - INFO - Connected! Production DC5 - IPv4
+2025-09-13 22:37:23,396 - pyrogram.session.auth - INFO - Done auth key exchange: DhGenOk
+2025-09-13 22:37:23,396 - pyrogram.connection.connection - INFO - Disconnected
+2025-09-13 22:37:23,402 - pyrogram.connection.connection - INFO - Connecting...
+2025-09-13 22:37:23,521 - pyrogram.connection.connection - INFO - Connected! Production DC5 - IPv4
+2025-09-13 22:37:23,522 - pyrogram.session.session - INFO - NetworkTask started
+2025-09-13 22:37:24,010 - pyrogram.session.session - INFO - Session initialized: Layer 158
+2025-09-13 22:37:24,010 - pyrogram.session.session - INFO - Device: CPython 3.12.6 - Pyrogram 2.0.106
+2025-09-13 22:37:24,010 - pyrogram.session.session - INFO - System: Windows 11 (en)
+2025-09-13 22:37:24,010 - pyrogram.session.session - INFO - Session started
+2025-09-13 22:37:24,011 - pyrogram.session.session - INFO - PingTask started

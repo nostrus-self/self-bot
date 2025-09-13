@@ -1,0 +1,28 @@
+{
+    "api_id": "20270957",
+    "api_hash": "e4cf9a03727137db5eed57e7802e6cce",
+    "session_name": "group_creator_bot",
+    "group_settings": {
+        "title": "Nostrus MM deal | @nostrus",
+        "description": "Make sure you’re interacting with the real me, not an impersonator! Verify that my usernames is @nostrus before engaging with any of my services.",
+        "photo_path": "main.jpeg",
+        "qr_photo_path": "qp.png"
+    },
+    "bot_settings": {
+        "cooldown_seconds": 300,
+        "max_groups_per_hour": 10,
+        "enable_logging": true,
+        "trigger_word": ".mm"
+    },
+    "group_permissions": {
+        "can_send_messages": true,
+        "can_send_media_messages": true,
+        "can_send_other_messages": true,
+        "can_add_web_page_previews": true,
+        "can_invite_users": true,
+    "can_pin_messages": false
+    },
+
+    "mm_folder_position": 3
+
+}
